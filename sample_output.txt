@@ -1,0 +1,28 @@
+Adding sample expenses...
+
+✅ Expense added: Grocery Shopping - ₹1200 (Food)
+✅ Expense added: Uber Ride - ₹350 (Transport)
+✅ Expense added: Netflix Subscription - ₹649 (Entertainment)
+✅ Expense added: Electricity Bill - ₹2200 (Utilities)
+✅ Expense added: Restaurant Dinner - ₹850 (Food)
+✅ Expense added: Movie Tickets - ₹500 (Entertainment)
+
+--- All Expenses ---
+ID  Title               Amount    Category       Date        
+-------------------------------------------------------------
+1   Grocery Shopping    1200.0    Food           2025-07-01  
+2   Uber Ride           350.0     Transport      2025-07-02  
+3   Netflix Subscription649.0     Entertainment  2025-07-03  
+4   Electricity Bill    2200.0    Utilities      2025-07-04  
+5   Restaurant Dinner   850.0     Food           2025-07-05  
+6   Movie Tickets       500.0     Entertainment  2025-07-06  
+
+📊 Spending Summary by Category
+-----------------------------------
+Food                ₹2050.00
+Transport           ₹350.00
+Entertainment       ₹1149.00
+Utilities           ₹2200.00
+-----------------------------------
+Total               ₹5749.00
+📁 Exported to demo_export.csv

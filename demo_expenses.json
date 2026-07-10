@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "title": "Grocery Shopping",
+        "amount": 1200.0,
+        "category": "Food",
+        "date": "2025-07-01"
+    },
+    {
+        "id": 2,
+        "title": "Uber Ride",
+        "amount": 350.0,
+        "category": "Transport",
+        "date": "2025-07-02"
+    },
+    {
+        "id": 3,
+        "title": "Netflix Subscription",
+        "amount": 649.0,
+        "category": "Entertainment",
+        "date": "2025-07-03"
+    },
+    {
+        "id": 4,
+        "title": "Electricity Bill",
+        "amount": 2200.0,
+        "category": "Utilities",
+        "date": "2025-07-04"
+    },
+    {
+        "id": 5,
+        "title": "Restaurant Dinner",
+        "amount": 850.0,
+        "category": "Food",
+        "date": "2025-07-05"
+    },
+    {
+        "id": 6,
+        "title": "Movie Tickets",
+        "amount": 500.0,
+        "category": "Entertainment",
+        "date": "2025-07-06"
+    }
+]
